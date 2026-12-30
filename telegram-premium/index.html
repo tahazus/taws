@@ -1,3 +1,5 @@
+---
+---
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
@@ -32,7 +34,7 @@
     <link rel="icon" href="/assets/images/taha.png" type="image/png"/>
 
     <!-- tailwinds -->
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="/assets/style/tailwind.css">
 
     <!-- font awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
@@ -45,7 +47,7 @@
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "TAWS",
-    "url": "https://tawss.ir/telegram-premium//",
+    "url": "https://tawss.ir/telegram-premium/",
     "logo": "https://tawss.ir/assets/images/telegrampremium.webp",
     "description": "خرید Telegram Premium به صورت قانونی و با گیفت رسمی. فعال‌سازی سریع، بدون نیاز به رمز عبور یا ورود به حساب کاربری، همراه با پشتیبانی کامل از TAWS.",
     "sameAs": [
@@ -61,7 +63,7 @@
 <body class="bg-[#000000] font-[Arad] min-h-screen">
 
 <!-- header -->
-<div id="header"></div>
+{% include header.html %}
 
 <!-- ================= Hero ================= -->
 
@@ -882,7 +884,7 @@
 
 
 <!-- Footer -->
-<div id="footer-norm"></div>
+{% include footer-norm.html %}
 
 <button
     id="backToTop"
@@ -916,11 +918,9 @@
 
 </body>
 
-<!-- Components -->
-<script src="../assets/js/include.js"></script>
 
 <!-- Alpine.js -->
-<script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.9/dist/cdn.min.js" defer></script>
 
 <script>
 const backToTop = document.getElementById("backToTop");

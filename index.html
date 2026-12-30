@@ -1,3 +1,5 @@
+---
+---
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 
@@ -42,7 +44,7 @@
     <meta name="twitter:image:alt" content="TAWS — خدمات استیم و اشتراک‌های دیجیتال">
 
     <!-- Tailwind -->
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="/assets/style/tailwind.css">
 
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
@@ -89,29 +91,27 @@
 <body class="bg-[#000000] font-[Arad] min-h-screen">
 
 <!-- header -->
-<div id="header"></div>
+{% include header.html %}
 
 <!-- hero -->
-<div id="hero"></div>
+{% include hero.html %}
 
 <!-- product -->
-<div id="product"></div>
+{% include product.html %}
 
 <!-- aboutus -->
-<div id="aboutus"></div>
+{% include aboutus.html %}
 
 <!-- help -->
-<div id="help"></div>
+{% include help.html %}
 
 <!-- Footer -->
-<div id="footer"></div>
+{% include footer.html %}
 
 </body>
 
-<!-- Components -->
-<script src="/assets/js/include.js"></script>
 
 <!-- Alpine.js -->
-<script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.9/dist/cdn.min.js" defer></script>
 
 </html>
